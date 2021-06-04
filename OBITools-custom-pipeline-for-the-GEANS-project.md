@@ -23,9 +23,21 @@ Alternatively, it is possible the OBITools pipeline for both the quality filteri
 
 This step of the pipeline uses a typical BLAST alignment command to align the samples to the GEANS database. The similarity threshold in the command is set to 97%. 
 
+To use the BLAST command that is available here, the syntax is: 
+
+`./blast_obi.sh obitools_output_file.fasta output_file.fa`
+
+Also it is necessary to change the location of the database inside the code of the script. 
+
 ### Quantification of taxa
 
-For the quantification of top alignment per query, we wrote a custom perl code that does just that as well as giving a few more statistics about the quality of each aligning taxa.  
+For the quantification of top aligning taxa per query, we wrote a custom perl code that does just that as well as giving a few more statistics about the quality of each aligning taxa.  
  
+The syntax is as such: 
+
+`./gross_taxa_count.pl blast_obi_file.bl > output_file.tsv`
+
+
+### Citations
 
 Boyer F., Mercier C., Bonin A., Taberlet P., Coissac E. (2014) OBITools: a Unix-inspired software package for DNA metabarcoding. Molecular Ecology Resources, submitted.
