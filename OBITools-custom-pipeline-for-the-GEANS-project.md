@@ -2,7 +2,7 @@
 
 This pipeline was designed to test the efficacy of the OBITools program (Boyer et al; 2014) in the quality filtering, merging and taxonomic assignment of benthic samples. 
 
-The creation of this pipeline is part of a collaboration with the GEANS project which aims to establish accurate and standardized methods for assessing benthic communities. 
+The creation of this pipeline is part of a collaboration with the GEANS project which aims to establish accurate and standardized methods for assessing benthic communities in the North Sea. 
 
 To ran this pipeline you will need to install the OBITools3 software:
 https://git.metabarcoding.org/obitools/obitools3
