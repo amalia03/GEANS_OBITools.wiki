@@ -40,6 +40,9 @@ The syntax is as such:
 
 `./gross_taxa_count.pl blast_obi_file.bl > output_file.tsv`
 
+The structure of the output is a tabulated file with the following columns: sp_name (the species/taxon name), sp_nmbr (the number of alignments to that particular species/taxon), proportion_sp_to_query (the proportion of alignments of that particular species/taxon to the total number of queries, from 0-1), sp_mean_alilength (mean alignment length of species/taxon), sp_mean_pid (average percent identity of species/taxa), sp_mean_score (mean alignment 
+ quality score of species/taxon). 
+ 
 
 ### Citations
 
