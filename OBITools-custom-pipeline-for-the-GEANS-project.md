@@ -2,13 +2,15 @@
 
 This pipeline was designed to test the efficacy of the OBITools program (Boyer et al; 2014) in the quality filtering, merging and taxonomic assignment of benthic samples. 
 
+The creation of this pipeline is part of a collaboration with the GEANS project which aims to establish accurate and standardized methods for assessing benthic communities. 
+
 To ran this pipeline you will need to install the OBITools3 software:
 https://git.metabarcoding.org/obitools/obitools3
 
 For the taxonomic annotation, the BLAST alignment tool from NCBI is required. 
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
   
-The creation of this pipeline is part of a collaboration with the GEANS project which aims to establish accurate and standardized methods for assessing benthic communities. 
+Having **Perl** and **R** installed is also necessary for the later steps of the workflow. 
  
 ### The OBItools pipeline
 
