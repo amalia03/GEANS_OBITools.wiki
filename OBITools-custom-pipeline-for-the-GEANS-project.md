@@ -8,7 +8,7 @@ https://git.metabarcoding.org/obitools/obitools3
 For the taxonomic annotation, the BLAST alignment tool from NCBI is required. 
 https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
   
-The creation of this pipeline is part of a collaboration that aims to establish accurate and standardised methods for assessing benthic communities. 
+The creation of this pipeline is part of a collaboration with the GEANS project which aims to establish accurate and standardized methods for assessing benthic communities. 
  
 ### The OBItools pipeline
 
@@ -17,6 +17,15 @@ Below is the main pipeline that utilizes a set of OBITool commands to quality fi
 `./obi_custom_pipeline.sh R1_file.fa R2_file.fa sample_name`
 
 The output from this pipeline is a quality filtered fasta file with the sample name, ready for taxonomic annotation. 
-Alternatively, it is possible the OBITools pipeline for both the quality filtering and taxonomic annotation. For this workflow however, I found that OBITools was too strict in its assignment and would only report a few allignments after the annotation step. 
+Alternatively, it is possible the OBITools pipeline for both the quality filtering and taxonomic annotation (saved in the file "compl_obit_custom.sh" . For this workflow however, I found that OBITools was too strict in its assignment and would only report a few alignments after the annotation step. The similarity threshold was set from 97% down to 70% yet alignments were still scarce. So I would not recommend using this script. 
+
+### Annotation to the database using BLAST
+
+This step of the pipeline uses a typical BLAST alignment command to align the samples to the GEANS database. The similarity threshold in the command is set to 97%. 
+
+### Quantification of taxa
+
+For the quantification of top alignment per query, we wrote a custom perl code that does just that as well as giving a few more statistics about the quality of each aligning taxa.  
+ 
 
 Boyer F., Mercier C., Bonin A., Taberlet P., Coissac E. (2014) OBITools: a Unix-inspired software package for DNA metabarcoding. Molecular Ecology Resources, submitted.
