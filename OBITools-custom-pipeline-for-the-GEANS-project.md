@@ -16,6 +16,8 @@ Having **Perl** and **R** installed is also necessary for the later steps of the
 
 Below is the main pipeline that utilizes a set of OBITool commands to quality filter the pair reads of a sample. 
 
+The syntax for this command should be written as such: 
+
 `./obi_custom_pipeline.sh R1_file.fq R2_file.fq sample_name`
 
 The output from this pipeline is a quality filtered fasta file that includes the name of the sample in the prefix.
