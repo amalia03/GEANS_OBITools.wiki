@@ -22,6 +22,7 @@ The syntax for this command should be written as such:
 
 The output from this pipeline is a quality filtered fasta file that includes the name of the sample in the prefix.
 This output file should then be used for the BLAST session.  
+
 Alternatively, it is possible the OBITools pipeline for both the quality filtering and taxonomic annotation (saved in the file "compl_obit_custom.sh" . For this workflow however, I found that OBITools was too strict in its assignment and would only report a few alignments after the annotation step. The similarity threshold was set from 97% down to 70% yet alignments were still scarce. So I would not recommend using this script. 
 
 ### Annotation to the database using BLAST
